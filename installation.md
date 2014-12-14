@@ -52,3 +52,17 @@ Step 11: Select yes to open the project and essentially repeat step 6, 7, and yo
 
 ![register VCS root](http://i.imgur.com/X2l9fJZ.png "register VCS root")
 
+Step 12: You must hit the "add root" link which is notated in red and on the right. It may be hard to see since the dialog can't be resized easily. 
+
+![add VCS root](http://i.imgur.com/bMeReeS.png "add VCS root")
+
+Step 13: You'll see the VCS root added for the glframeworks repo which you just checked out. 
+
+![add VCS root success](http://i.imgur.com/I0u35lu.png "add VCS root success")
+
+Step 14: Almost there. Let Gradle finish and expand the "project" tab on the upper right. The top module "java6-android-gldemos" is the only module of the gldemos repo and the rest are references from the glframeworks repo. You can now connect an Android device and hit the "play" button seen in the upper right of this image:
+
+![gldemos ready!](http://i.imgur.com/AnXJ1Vw.png "gldemos ready!")
+
+If all has worked then you'll hopefully be compiling the source code and soon be deploying to a device. If you haven't enabled developer mode on you device yet follow this tutorial
+
