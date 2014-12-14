@@ -33,3 +33,7 @@ Step 6: (no image) Hit "yes" to open the project.
 Step 7: Verify that "Use default gradle wrapper (recommended)" is selected.
 
 ![Import Gradle](http://i.imgur.com/wQzOZnj.png "Import Gradle")
+
+Step 8: Gradle will start chugging along, but this dialog may pop up asking you to restart Android Studio... Do not click on it as Gradle is still working in the background. You can click "no". 
+
+![Just say no!](http://i.imgur.com/hZX7I74.png "Just say no!")
