@@ -18,3 +18,8 @@ Step 3: Select "Check out project from Version Control" then select "Github" in 
 
 ![Check out VCS](http://i.imgur.com/NESozPS.png "Check out VCS")
 
+Step 4: Enter in the "https" github URL for the <a href="https://github.com/typhonrt/modern-java6-android-glframework" target="_blank">modern-java6-android-glframework</a> repo. The URL you need is:
+
+https://github.com/typhonrt/modern-java6-android-glframework.git
+
+![Checkout glframework](http://i.imgur.com/OpveMMi.png "Checkout glframework")
