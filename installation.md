@@ -38,7 +38,17 @@ Step 8: Gradle will start chugging along, but this dialog may pop up asking you 
 
 ![Just say no!](http://i.imgur.com/hZX7I74.png "Just say no!")
 
-Step 9: Gradle will finish processing and compile the project and if you click the "project" tab on the upper left side the left pane window will open and you should see 5 modules. 
+Step 9: Gradle will finish processing and compile the project and if you click the "project" tab on the upper left side the left pane window will open and you should see 5 modules. You can close this project now as it is just the GL framework code. Next you will check out the demos codebase essentially repeating step 3 - 9 with a different repo URL.
 
 ![glframework done](http://i.imgur.com/W4JRwyT.png "glframework done")
+
+-----------------
+
+Step 10: Repeat checking out the <a href="https://github.com/typhonrt/modern-java6-android-gldemos" target="_blank">modern-java6-android-gldemos</a> repo essentially starting from "step 3" above, but use the following URL:
+
+https://github.com/typhonrt/modern-java6-android-gldemos.git
+
+Step 11: Select yes to open the project and essentially repeat step 6, 7, and you may see step 8 (don't reload the project) as Gradle is still chugging along. However what is different with the gldemos repo is that it references the glframework repo and you'll see quickly flashing in the upper right a green dialog mentioning an "unregistered VCS root" This is the glframework root which is referenced by gldemos. This is what the dialog looks like:
+
+![register VCS root](http://i.imgur.com/X2l9fJZ.png "register VCS root")
 
