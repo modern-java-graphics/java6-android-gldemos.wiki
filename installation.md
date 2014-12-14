@@ -27,3 +27,9 @@ Step 5: Enter in the "https" github URL for the <a href="https://github.com/typh
 https://github.com/typhonrt/modern-java6-android-glframework.git
 
 ![Checkout glframework](http://i.imgur.com/OpveMMi.png "Checkout glframework")
+
+Step 6: (no image) Hit "yes" to open the project. 
+
+Step 7: Verify that "Use default gradle wrapper (recommended)" is selected.
+
+![Import Gradle](http://i.imgur.com/wQzOZnj.png "Import Gradle")
