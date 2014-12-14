@@ -14,7 +14,7 @@ Step 1: Create a directory to download both repos to (<a href="https://github.co
 
 Step 2: Open Android Studio 1.0.1 
 
-Step 3: Select "Check out project from Version Control"
+Step 3: Select "Check out project from Version Control" then select "Github" in the list.
 
-![Check out VCS](http://i.imgur.com/9CDUSID.png "Check out VCS")
+![Check out VCS](http://i.imgur.com/NESozPS.png "Check out VCS")
 
