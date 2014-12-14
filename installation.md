@@ -37,3 +37,8 @@ Step 7: Verify that "Use default gradle wrapper (recommended)" is selected.
 Step 8: Gradle will start chugging along, but this dialog may pop up asking you to restart Android Studio... Do not click on it as Gradle is still working in the background. You can click "no". 
 
 ![Just say no!](http://i.imgur.com/hZX7I74.png "Just say no!")
+
+Step 9: Gradle will finish processing and compile the project and if you click the "project" tab on the upper left side the left pane window will open and you should see 5 modules. 
+
+![glframework done](http://i.imgur.com/W4JRwyT.png "glframework done")
+
