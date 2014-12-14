@@ -48,7 +48,7 @@ Step 10: Repeat checking out the <a href="https://github.com/typhonrt/modern-jav
 
 https://github.com/typhonrt/modern-java6-android-gldemos.git
 
-Step 11: Select yes to open the project and essentially repeat step 6, 7, and you may see step 8 (don't reload the project) as Gradle is still chugging along. However what is different with the gldemos repo is that it references the glframework repo and you'll see quickly flashing in the upper right a green dialog mentioning an "unregistered VCS root" This is the glframework root which is referenced by gldemos. This is what the dialog looks like:
+Step 11: Select yes to open the project and essentially repeat step 6, 7, and you may see step 8 (don't reload the project) as Gradle is still chugging along. However what is different with the gldemos repo is that it references the glframework repo and you'll see quickly flashing in the upper right a green dialog mentioning an "unregistered VCS root detected" This is the glframework root which is referenced by gldemos. This is what the dialog looks like and you must quickly hit "Configure":
 
 ![register VCS root](http://i.imgur.com/X2l9fJZ.png "register VCS root")
 
