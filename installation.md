@@ -1,1 +1,20 @@
-Hello
+Device requirements: Android 5.0+ / OpenGL ES 3.0+ 
+
+IDE requirements: Android Studio 1.0.1 / build tools: 21.1.2
+
+These samples require the latest Android Studio developer setup. To install Android Studio please <a href="http://developer.android.com/sdk/index.html" target="_blank">download it here</a>
+
+If you have an older version of Android Studio you might be best served simply reinstalling it. 
+
+This installation guide more or less has been quickly assembled and better details will be provided soon. 
+
+It is relatively important to follow the steps below as Android Studio while recently marked as "1.0" still has plenty of quirks. Order more or less matters for a smooth check out and build process to succeed.
+
+Step 1: Create a directory to download both repos to (<a href="https://github.com/typhonrt/modern-java6-android-glframework" target="_blank">modern-java6-android-glframework</a> & <a href="https://github.com/typhonrt/modern-java6-android-glframework" target="_blank">modern-java6-android-glframework</a>). Perhaps name it "ModernGLDemos".
+
+Step 2: Open Android Studio 1.0.1 
+
+Step 3: Select "Check out project from Version Control"
+
+![Check out VCS](http://i.imgur.com/9CDUSID.png "Check out VCS")
+
