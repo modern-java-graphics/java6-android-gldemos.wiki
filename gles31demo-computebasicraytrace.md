@@ -1,1 +1,3 @@
 # ComputeBasicRayTrace
+
+This demo was ported from desktop Java / LWJGL and converted to work with OpenGL ES 3.1 and compute shaders. The original author, Kai Burjack, has a fantastic <a href="https://github.com/LWJGL/lwjgl3/wiki/2.6.1.-Ray-tracing-with-OpenGL-Compute-Shaders-%28Part-I%29" target="_blank">blog post</a> describing in detail the basics of ray tracing. His follow up posts on a more complete ray tracing example will be ported to Android imminently once he makes them available.
