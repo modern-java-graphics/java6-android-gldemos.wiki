@@ -66,6 +66,6 @@ Step 14: Almost there. Let Gradle finish and expand the "project" tab on the upp
 
 ![gldemos ready!](http://i.imgur.com/AnXJ1Vw.png "gldemos ready!")
 
-If all has worked then you'll hopefully be compiling the source code and soon be deploying to a device. If you haven't enabled developer mode on your device yet follow <a href="http://developer.android.com/tools/device.html#device-developer-options" target="_blank">this tutorial</a>
+If all has worked then you'll hopefully be compiling the source code and soon be deploying to a device. If you haven't enabled developer mode on your device yet follow <a href="http://developer.android.com/tools/device.html#device-developer-options" target="_blank">this tutorial</a>.
 
 Enjoy the demo code as there is more coming soon!
