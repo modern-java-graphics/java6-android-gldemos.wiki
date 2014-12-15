@@ -40,7 +40,7 @@ Step 8: Gradle will start chugging along, but this dialog may pop up asking you 
 
 ![Just say no!](http://i.imgur.com/hZX7I74.png "Just say no!")
 
-Step 9: Gradle will finish processing and compile the project and if you click the "project" tab on the upper left side the left pane window will open and you should see 5 modules. You can close this project now as it is just the GL framework code. Next you will check out the demos codebase essentially repeating step 3 - 9 with a different repo URL.
+Step 9: Gradle will finish processing and compile the project and if you click the "project" tab on the upper left side the left pane window will open and you should see 5 modules. You can close this project now as it is just the GL framework code. Next you will check out the demos codebase essentially repeating step 3 - 9 with a different repo URL. First close the existing project as that will take you back to the initial Android Studio starting console.
 
 ![glframework done](http://i.imgur.com/W4JRwyT.png "glframework done")
 
