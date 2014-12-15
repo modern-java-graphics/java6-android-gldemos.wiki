@@ -12,7 +12,7 @@ This installation guide more or less has been quickly assembled and better detai
 
 It is relatively important to follow the steps below as Android Studio while recently marked as "1.0" still has plenty of quirks. Order more or less matters for a smooth check out and build process to succeed.
 
-Step 1: Create a directory to download both repos to (<a href="https://github.com/typhonrt/modern-java6-android-glframework" target="_blank">modern-java6-android-glframework</a> & <a href="https://github.com/typhonrt/modern-java6-android-glframework" target="_blank">modern-java6-android-glframework</a>). Perhaps name it "ModernGLDemos".
+Step 1: Create a directory to download both repos to (<a href="https://github.com/typhonrt/modern-java6-android-glframework" target="_blank">modern-java6-android-glframework</a> & <a href="https://github.com/typhonrt/modern-java6-android-gldemos" target="_blank">modern-java6-android-gldemos</a>). Perhaps name it "ModernGLDemos".
 
 Step 2: Open Android Studio 1.0.1 
 
