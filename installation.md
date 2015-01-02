@@ -46,23 +46,29 @@ Step 9: Gradle will finish processing and compile the project and if you click t
 
 -----------------
 
-Step 10: Repeat checking out the <a href="https://github.com/typhonrt/modern-java6-android-gldemos" target="_blank">modern-java6-android-gldemos</a> repo essentially starting from "step 3" above, but use the following URL:
+Step 10: Repeat checking out the <a href="https://github.com/typhonrt/modern-java6-android-demoframework" target="_blank">modern-java6-android-demoframework</a> repo essentially starting from "step 3" above, but use the following URL:
+
+https://github.com/typhonrt/modern-java6-android-demoframework
+
+-----------------
+
+Step 11: Repeat checking out the <a href="https://github.com/typhonrt/modern-java6-android-gldemos" target="_blank">modern-java6-android-gldemos</a> repo essentially starting from "step 3" above, but use the following URL:
 
 https://github.com/typhonrt/modern-java6-android-gldemos.git
 
-Step 11: Select yes to open the project and essentially repeat step 6, 7, and you may see step 8 (don't reload the project) as Gradle is still chugging along. However what is different with the gldemos repo is that it references the glframework repo and you'll see quickly flashing in the upper right a green dialog mentioning an "unregistered VCS root detected" This is the glframework root which is referenced by gldemos. This is what the dialog looks like and you must quickly hit "Configure":
+Step 12: Select yes to open the project and essentially repeat step 6, 7, and you may see step 8 (don't reload the project) as Gradle is still chugging along. However what is different with the gldemos repo is that it references the glframework repo and you'll see quickly flashing in the upper right a green dialog mentioning an "unregistered VCS root detected" This is the glframework root which is referenced by gldemos. This is what the dialog looks like and you must quickly hit "Configure":
 
 ![register VCS root](http://i.imgur.com/X2l9fJZ.png "register VCS root")
 
-Step 12: You must hit the "add root" link which is notated in red and on the right. It may be hard to see since the dialog can't be resized easily. 
+Step 13: You must hit the "add root" link which is notated in red and on the right. It may be hard to see since the dialog can't be resized easily. You need to add both glframework and demoframework roots. 
 
 ![add VCS root](http://i.imgur.com/bMeReeS.png "add VCS root")
 
-Step 13: You'll see the VCS root added for the glframeworks repo which you just checked out. 
+Step 14: You'll see the VCS root added for the glframework and demoframework repo which you just checked out. 
 
 ![add VCS root success](http://i.imgur.com/I0u35lu.png "add VCS root success")
 
-Step 14: Almost there. Let Gradle finish and expand the "project" tab on the upper right. The top module "java6-android-gldemos" is the only module of the gldemos repo and the rest are references from the glframeworks repo. You can now connect an Android device and hit the "play" button seen in the upper right of this image:
+Step 15: Almost there. Let Gradle finish and expand the "project" tab on the upper right. The top module "java6-android-gldemos" is the only module of the gldemos repo and the rest are references from the glframeworks repo. You can now connect an Android device and hit the "play" button seen in the upper right of this image:
 
 ![gldemos ready!](http://i.imgur.com/AnXJ1Vw.png "gldemos ready!")
 
